@@ -1,0 +1,25 @@
+{
+  "format_version": "1.26.70",
+  "minecraft:block": {
+    "description": {
+      "identifier": "scaleshift:exit_pad",
+      "menu_category": {
+        "category": "none"
+      }
+    },
+    "components": {
+      "minecraft:geometry": "minecraft:geometry.full_block",
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "scaleshift_dome_base"
+        },
+        "up": {
+          "texture": "scaleshift_exit_pad"
+        }
+      },
+      "minecraft:light_emission": 12,
+      "minecraft:destructible_by_mining": false,
+      "minecraft:destructible_by_explosion": false
+    }
+  }
+}

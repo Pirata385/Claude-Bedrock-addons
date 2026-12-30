@@ -1,0 +1,39 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "scaleshift:enlarging_lens"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "AGA",
+      "GXG",
+      " S "
+    ],
+    "key": {
+      "A": {
+        "item": "minecraft:amethyst_shard"
+      },
+      "G": {
+        "item": "minecraft:gold_ingot"
+      },
+      "S": {
+        "item": "minecraft:stick"
+      },
+      "X": {
+        "item": "minecraft:slime_ball"
+      }
+    },
+    "unlock": [
+      {
+        "item": "minecraft:amethyst_shard"
+      }
+    ],
+    "result": {
+      "item": "scaleshift:enlarging_lens",
+      "count": 1
+    }
+  }
+}

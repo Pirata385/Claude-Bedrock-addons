@@ -1,0 +1,83 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.scaleshift.black_hole.face": {
+      "loop": true,
+      "bones": {
+        "body": {
+          "rotation": [
+            "q.camera_rotation(0)",
+            "q.camera_rotation(1)",
+            0
+          ]
+        }
+      }
+    },
+    "animation.scaleshift.debris.tumble": {
+      "loop": true,
+      "bones": {
+        "t": {
+          "rotation": [
+            "q.life_time * 210",
+            "q.life_time * 160",
+            "q.life_time * 90"
+          ]
+        },
+        "s": {
+          "rotation": [
+            "q.life_time * 210",
+            "q.life_time * 160",
+            "q.life_time * 90"
+          ]
+        },
+        "d": {
+          "rotation": [
+            "q.life_time * 210",
+            "q.life_time * 160",
+            "q.life_time * 90"
+          ]
+        }
+      }
+    },
+    "animation.scaleshift.mini_player.move": {
+      "loop": true,
+      "bones": {
+        "head": {
+          "rotation": [
+            "q.target_x_rotation",
+            "q.target_y_rotation",
+            0
+          ]
+        },
+        "rightArm": {
+          "rotation": [
+            "-math.cos(q.modified_distance_moved * 38.17) * 57.3 * math.min(1, q.modified_move_speed)",
+            0,
+            0
+          ]
+        },
+        "leftArm": {
+          "rotation": [
+            "math.cos(q.modified_distance_moved * 38.17) * 57.3 * math.min(1, q.modified_move_speed)",
+            0,
+            0
+          ]
+        },
+        "rightLeg": {
+          "rotation": [
+            "math.cos(q.modified_distance_moved * 38.17) * 57.3 * math.min(1, q.modified_move_speed)",
+            0,
+            0
+          ]
+        },
+        "leftLeg": {
+          "rotation": [
+            "-math.cos(q.modified_distance_moved * 38.17) * 57.3 * math.min(1, q.modified_move_speed)",
+            0,
+            0
+          ]
+        }
+      }
+    }
+  }
+}

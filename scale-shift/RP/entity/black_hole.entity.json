@@ -1,0 +1,40 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "scaleshift:black_hole",
+      "materials": {
+        "default": "entity_emissive_alpha"
+      },
+      "textures": {
+        "f0": "textures/scaleshift/black_hole/0",
+        "f1": "textures/scaleshift/black_hole/1",
+        "f2": "textures/scaleshift/black_hole/2",
+        "f3": "textures/scaleshift/black_hole/3",
+        "f4": "textures/scaleshift/black_hole/4",
+        "f5": "textures/scaleshift/black_hole/5",
+        "f6": "textures/scaleshift/black_hole/6",
+        "f7": "textures/scaleshift/black_hole/7",
+        "f8": "textures/scaleshift/black_hole/8",
+        "f9": "textures/scaleshift/black_hole/9",
+        "f10": "textures/scaleshift/black_hole/10",
+        "f11": "textures/scaleshift/black_hole/11"
+      },
+      "geometry": {
+        "default": "geometry.scaleshift.black_hole"
+      },
+      "animations": {
+        "face": "animation.scaleshift.black_hole.face"
+      },
+      "scripts": {
+        "scale": "q.property('scaleshift:size')",
+        "animate": [
+          "face"
+        ]
+      },
+      "render_controllers": [
+        "controller.render.scaleshift_black_hole"
+      ]
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "scaleshift:black_hole_cannon"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "XEX",
+      "OSO",
+      " N "
+    ],
+    "key": {
+      "X": {
+        "item": "minecraft:ender_eye"
+      },
+      "E": {
+        "item": "minecraft:end_crystal"
+      },
+      "O": {
+        "item": "minecraft:crying_obsidian"
+      },
+      "S": {
+        "item": "minecraft:nether_star"
+      },
+      "N": {
+        "item": "minecraft:netherite_ingot"
+      }
+    },
+    "unlock": [
+      {
+        "item": "minecraft:nether_star"
+      }
+    ],
+    "result": {
+      "item": "scaleshift:black_hole_cannon",
+      "count": 1
+    }
+  }
+}

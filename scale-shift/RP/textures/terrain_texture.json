@@ -1,0 +1,32 @@
+{
+  "resource_pack_name": "scaleshift",
+  "texture_name": "atlas.terrain",
+  "padding": 8,
+  "num_mip_levels": 4,
+  "texture_data": {
+    "scaleshift_miniaturizer_top": {
+      "textures": "textures/scaleshift/blocks/miniaturizer_top"
+    },
+    "scaleshift_miniaturizer_front": {
+      "textures": "textures/scaleshift/blocks/miniaturizer_front"
+    },
+    "scaleshift_miniaturizer_side": {
+      "textures": "textures/scaleshift/blocks/miniaturizer_side"
+    },
+    "scaleshift_miniaturizer_bottom": {
+      "textures": "textures/scaleshift/blocks/miniaturizer_bottom"
+    },
+    "scaleshift_dome_glass": {
+      "textures": "textures/scaleshift/blocks/dome_glass"
+    },
+    "scaleshift_dome_base": {
+      "textures": "textures/scaleshift/blocks/dome_base"
+    },
+    "scaleshift_exit_pad": {
+      "textures": "textures/scaleshift/blocks/exit_pad"
+    },
+    "scaleshift_nothing": {
+      "textures": "textures/scaleshift/blocks/nothing"
+    }
+  }
+}

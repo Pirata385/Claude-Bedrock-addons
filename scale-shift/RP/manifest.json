@@ -1,0 +1,39 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Scale Shift",
+    "description": "Grow, shrink, bottle up the world and fire black holes. (Resource pack)",
+    "uuid": "91ee78c0-8f33-4dc6-8d23-28c12a69b32a",
+    "version": [
+      1,
+      0,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      26,
+      70
+    ]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "39beb043-83a1-41c7-b7c2-4e8e4bfac23c",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "uuid": "f8465e25-bba1-4fdf-8419-1b51743efb1c",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ]
+}

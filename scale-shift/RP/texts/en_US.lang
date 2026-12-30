@@ -1,0 +1,62 @@
+pack.name=Scale Shift
+pack.description=Grow, shrink, bottle up the world and fire black holes.
+
+item.scaleshift:enlarging_lens.name=Enlarging Lens
+item.scaleshift:reducing_lens.name=Reducing Lens
+item.scaleshift:black_hole_cannon.name=Black Hole Cannon
+item.scaleshift:packed_dome.name=Packed Glass Dome
+
+tile.scaleshift:miniaturizer.name=Miniaturizer
+tile.scaleshift:dome.name=Glass Dome
+tile.scaleshift:dome_glass.name=Dome Glass
+tile.scaleshift:dome_floor.name=Dome Floor
+tile.scaleshift:exit_pad.name=Dome Exit
+tile.scaleshift:carved.name=Carved Block
+
+entity.scaleshift:black_hole.name=Black Hole
+entity.scaleshift:singularity.name=Singularity
+entity.scaleshift:debris.name=Debris
+entity.scaleshift:voxels.name=Mini Blocks
+entity.scaleshift:mini.name=Miniature
+entity.scaleshift:mini_player.name=Tiny Player
+
+dimension.scaleshift:pocket=Inside the Dome
+
+scaleshift.lens.no_room=Not enough room to grow here.
+scaleshift.lens.max=This is the largest size possible.
+scaleshift.lens.min=This is the smallest size possible.
+scaleshift.lens.size=Size: %1x
+scaleshift.lens.mob=%1: %2x
+scaleshift.camera.title=Scaled View
+scaleshift.camera.view=Camera
+scaleshift.camera.third=Third person
+scaleshift.camera.eye=Eye level
+scaleshift.camera.anchor=Camera anchor (change it if the camera sits too high or too low)
+scaleshift.camera.head=Head
+scaleshift.camera.feet=Feet
+scaleshift.camera.smooth=Free camera
+scaleshift.mining.crumbs=%1: %2%% of a block collected
+scaleshift.dome.title=Miniaturizer
+scaleshift.dome.depth=Blocks of ground to include
+scaleshift.dome.action=Action
+scaleshift.dome.preview=Show the area outline
+scaleshift.dome.capture=Miniaturize the area
+scaleshift.dome.working=Miniaturizing...
+scaleshift.dome.done=The area is now inside the dome.
+scaleshift.dome.top_blocked=Clear the block above the Miniaturizer first.
+scaleshift.dome.in_pocket=The Miniaturizer does not work inside a dome.
+scaleshift.dome.contains_dome=The area contains another dome or Miniaturizer.
+scaleshift.dome.unloaded=Part of the area is not loaded. Get closer.
+scaleshift.dome.height=The area goes beyond the world height.
+scaleshift.dome.empty=There is nothing to miniaturize there.
+scaleshift.dome.failed=Something went wrong. Nothing was changed.
+scaleshift.dome.shrink=Shrink to 1/16x or less and touch the glass to enter.
+scaleshift.dome.occupied=Someone is inside the dome.
+scaleshift.dome.restored=The area is back in its original place (%1, %2, %3).
+scaleshift.dome.packed=The original place is occupied, so the dome was packed as an item.
+scaleshift.dome.picked=Dome packed. Place it anywhere.
+scaleshift.dome.busy=The dome is busy. Try again in a moment.
+scaleshift.dome.duplicate=This dome was already opened somewhere else.
+scaleshift.dome.blocked=There is no room to place the dome here.
+scaleshift.dome.lore=Holds a miniaturized 16x16x16 area
+scaleshift.dome.tip=Touch the glass while tiny to enter
