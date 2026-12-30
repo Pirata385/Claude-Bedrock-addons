@@ -1,0 +1,12 @@
+{
+  "format_version": "1.26.50",
+  "minecraft:camera_preset": {
+    "identifier": "scaleshift:third_6_feet",
+    "inherit_from": "scaleshift:third_6",
+    "entity_offset": [
+      0.0,
+      0.81,
+      0.0
+    ]
+  }
+}

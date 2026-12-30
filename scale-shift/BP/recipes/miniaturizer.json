@@ -1,0 +1,39 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "scaleshift:miniaturizer"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "GGG",
+      "ILI",
+      "OOO"
+    ],
+    "key": {
+      "G": {
+        "item": "minecraft:glass"
+      },
+      "I": {
+        "item": "minecraft:iron_ingot"
+      },
+      "L": {
+        "item": "scaleshift:reducing_lens"
+      },
+      "O": {
+        "item": "minecraft:obsidian"
+      }
+    },
+    "unlock": [
+      {
+        "item": "scaleshift:reducing_lens"
+      }
+    ],
+    "result": {
+      "item": "scaleshift:miniaturizer",
+      "count": 1
+    }
+  }
+}

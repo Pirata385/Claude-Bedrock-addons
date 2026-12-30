@@ -1,0 +1,21 @@
+{
+  "format_version": "1.21.40",
+  "scaleshift:miniaturizer": {
+    "sound": "metal"
+  },
+  "scaleshift:dome": {
+    "sound": "glass"
+  },
+  "scaleshift:dome_glass": {
+    "sound": "glass"
+  },
+  "scaleshift:dome_floor": {
+    "sound": "wood"
+  },
+  "scaleshift:exit_pad": {
+    "sound": "wood"
+  },
+  "scaleshift:carved": {
+    "sound": "stone"
+  }
+}

@@ -1,0 +1,911 @@
+{
+  "format_version": "1.26.70",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "minecraft:player",
+      "is_summonable": false,
+      "is_spawnable": false,
+      "spawn_category": "creature"
+    },
+    "components": {
+      "minecraft:attack": {
+        "damage": 1
+      },
+      "minecraft:block_climber": {},
+      "minecraft:breathable": {
+        "generates_bubbles": false,
+        "inhale_time": 3.75,
+        "suffocate_time": -1,
+        "total_supply": 15
+      },
+      "minecraft:can_climb": {},
+      "minecraft:collision_box": {
+        "height": 1.8,
+        "width": 0.6
+      },
+      "minecraft:conditional_bandwidth_optimization": {},
+      "minecraft:environment_sensor": {
+        "triggers": {
+          "event": "minecraft:gain_raid_omen",
+          "filters": {
+            "all_of": [
+              {
+                "subject": "self",
+                "test": "has_mob_effect",
+                "value": "bad_omen"
+              },
+              {
+                "subject": "self",
+                "test": "is_in_village",
+                "value": true
+              }
+            ]
+          }
+        }
+      },
+      "minecraft:exhaustion_values": {
+        "sprint": 0.1,
+        "jump": 0.05,
+        "attack": 0.1,
+        "damage": 0.1,
+        "heal": 6.0,
+        "lunge": 4.0,
+        "sprint_jump": 0.2,
+        "mine": 0.005,
+        "swim": 0.01,
+        "walk": 0.0
+      },
+      "minecraft:experience_reward": {
+        "on_death": "Math.Min(query.player_level * 7, 100)"
+      },
+      "minecraft:hurt_on_condition": {
+        "damage_conditions": [
+          {
+            "cause": "lava",
+            "damage_per_tick": 4,
+            "filters": {
+              "operator": "==",
+              "test": "in_lava",
+              "subject": "self",
+              "value": true
+            }
+          }
+        ]
+      },
+      "minecraft:insomnia": {
+        "days_until_insomnia": 3
+      },
+      "minecraft:is_hidden_when_invisible": {},
+      "minecraft:loot": {
+        "table": "loot_tables/empty.json"
+      },
+      "minecraft:movement": {
+        "value": 0.1
+      },
+      "minecraft:nameable": {
+        "allow_name_tag_renaming": false,
+        "always_show": true
+      },
+      "minecraft:physics": {
+        "push_towards_closest_space": true
+      },
+      "minecraft:player.exhaustion": {
+        "max": 20,
+        "value": 0
+      },
+      "minecraft:player.experience": {
+        "max": 1,
+        "value": 0
+      },
+      "minecraft:player.level": {
+        "max": 24791,
+        "value": 0
+      },
+      "minecraft:player.saturation": {
+        "max": 20,
+        "value": 5
+      },
+      "minecraft:pushable_by_block": {},
+      "minecraft:apply_knockback_rules": {
+        "presets": [
+          {
+            "filter": {
+              "test": "enum_property",
+              "subject": "other",
+              "domain": "minecraft:sulfur_cube_archetype",
+              "value": "bouncy"
+            },
+            "horizontal_power": 0.165,
+            "vertical_power": 0.105,
+            "vertical_velocity_cap": 8.0,
+            "slowdown_scale": 1.0,
+            "scale_with_damage": true,
+            "knockback_mode": "hit_direction",
+            "extra_knockback_approach": "multiply_reduced"
+          },
+          {
+            "filter": {
+              "test": "enum_property",
+              "subject": "other",
+              "domain": "minecraft:sulfur_cube_archetype",
+              "value": "regular"
+            },
+            "horizontal_power": 0.165,
+            "vertical_power": 0.105,
+            "vertical_velocity_cap": 8.0,
+            "slowdown_scale": 1.0,
+            "scale_with_damage": true,
+            "knockback_mode": "hit_direction",
+            "extra_knockback_approach": "multiply_reduced"
+          },
+          {
+            "filter": {
+              "test": "enum_property",
+              "subject": "other",
+              "domain": "minecraft:sulfur_cube_archetype",
+              "value": "slow_bouncy"
+            },
+            "horizontal_power": 0.165,
+            "vertical_power": 0.24,
+            "vertical_velocity_cap": 8.0,
+            "slowdown_scale": 1.0,
+            "scale_with_damage": true,
+            "knockback_mode": "hit_direction",
+            "extra_knockback_approach": "multiply_reduced"
+          },
+          {
+            "filter": {
+              "test": "enum_property",
+              "subject": "other",
+              "domain": "minecraft:sulfur_cube_archetype",
+              "value": "slow_flat"
+            },
+            "horizontal_power": 0.165,
+            "vertical_power": 0.105,
+            "vertical_velocity_cap": 8.0,
+            "slowdown_scale": 1.0,
+            "scale_with_damage": true,
+            "knockback_mode": "hit_direction",
+            "extra_knockback_approach": "multiply_reduced"
+          },
+          {
+            "filter": {
+              "test": "enum_property",
+              "subject": "other",
+              "domain": "minecraft:sulfur_cube_archetype",
+              "value": "fast_flat"
+            },
+            "horizontal_power": 0.365,
+            "vertical_power": 0.09,
+            "vertical_velocity_cap": 8.0,
+            "slowdown_scale": 1.0,
+            "scale_with_damage": true,
+            "knockback_mode": "hit_direction",
+            "extra_knockback_approach": "multiply_reduced"
+          },
+          {
+            "filter": {
+              "test": "enum_property",
+              "subject": "other",
+              "domain": "minecraft:sulfur_cube_archetype",
+              "value": "light"
+            },
+            "horizontal_power": 0.165,
+            "vertical_power": 0.18,
+            "vertical_velocity_cap": 8.0,
+            "slowdown_scale": 1.0,
+            "scale_with_damage": true,
+            "knockback_mode": "hit_direction",
+            "extra_knockback_approach": "multiply_reduced"
+          },
+          {
+            "filter": {
+              "test": "enum_property",
+              "subject": "other",
+              "domain": "minecraft:sulfur_cube_archetype",
+              "value": "fast_sliding"
+            },
+            "horizontal_power": 0.265,
+            "vertical_power": 0.09,
+            "vertical_velocity_cap": 8.0,
+            "slowdown_scale": 1.0,
+            "scale_with_damage": true,
+            "knockback_mode": "hit_direction",
+            "extra_knockback_approach": "multiply_reduced"
+          },
+          {
+            "filter": {
+              "test": "enum_property",
+              "subject": "other",
+              "domain": "minecraft:sulfur_cube_archetype",
+              "value": "slow_sliding"
+            },
+            "horizontal_power": 0.165,
+            "vertical_power": 0.09,
+            "vertical_velocity_cap": 8.0,
+            "slowdown_scale": 1.0,
+            "scale_with_damage": true,
+            "knockback_mode": "hit_direction",
+            "extra_knockback_approach": "multiply_reduced"
+          },
+          {
+            "filter": {
+              "test": "enum_property",
+              "subject": "other",
+              "domain": "minecraft:sulfur_cube_archetype",
+              "value": "sticky"
+            },
+            "horizontal_power": 0.165,
+            "vertical_power": 0.09,
+            "vertical_velocity_cap": 8.0,
+            "slowdown_scale": 1.0,
+            "scale_with_damage": true,
+            "knockback_mode": "hit_direction",
+            "extra_knockback_approach": "multiply_reduced"
+          },
+          {
+            "filter": {
+              "test": "enum_property",
+              "subject": "other",
+              "domain": "minecraft:sulfur_cube_archetype",
+              "value": "high_resistance"
+            },
+            "horizontal_power": 0.165,
+            "vertical_power": 0.09,
+            "vertical_velocity_cap": 8.0,
+            "slowdown_scale": 1.0,
+            "scale_with_damage": true,
+            "knockback_mode": "hit_direction",
+            "extra_knockback_approach": "multiply_reduced"
+          },
+          {
+            "filter": {
+              "test": "enum_property",
+              "subject": "other",
+              "domain": "minecraft:sulfur_cube_archetype",
+              "value": "explosive"
+            },
+            "horizontal_power": 0.165,
+            "vertical_power": 0.09,
+            "vertical_velocity_cap": 8.0,
+            "slowdown_scale": 1.0,
+            "scale_with_damage": true,
+            "knockback_mode": "hit_direction",
+            "extra_knockback_approach": "multiply_reduced"
+          },
+          {
+            "filter": {
+              "test": "enum_property",
+              "subject": "other",
+              "domain": "minecraft:sulfur_cube_archetype",
+              "value": "hot"
+            },
+            "horizontal_power": 0.165,
+            "vertical_power": 0.105,
+            "vertical_velocity_cap": 8.0,
+            "slowdown_scale": 1.0,
+            "scale_with_damage": true,
+            "knockback_mode": "hit_direction",
+            "extra_knockback_approach": "multiply_reduced"
+          },
+          {
+            "filter": {
+              "test": "enum_property",
+              "subject": "other",
+              "domain": "minecraft:sulfur_cube_archetype",
+              "value": "cold"
+            },
+            "horizontal_power": 0.265,
+            "vertical_power": 0.09,
+            "vertical_velocity_cap": 8.0,
+            "slowdown_scale": 1.0,
+            "scale_with_damage": true,
+            "knockback_mode": "hit_direction",
+            "extra_knockback_approach": "multiply_reduced"
+          }
+        ]
+      },
+      "minecraft:rideable": {
+        "family_types": [
+          "parrot_tame"
+        ],
+        "pull_in_entities": true,
+        "seat_count": 2,
+        "seats": [
+          {
+            "lock_rider_rotation": 0,
+            "min_rider_count": 0,
+            "max_rider_count": 0,
+            "position": [
+              0.4,
+              -0.2,
+              -0.1
+            ]
+          },
+          {
+            "lock_rider_rotation": 0,
+            "min_rider_count": 1,
+            "max_rider_count": 2,
+            "position": [
+              -0.4,
+              -0.2,
+              -0.1
+            ]
+          }
+        ]
+      },
+      "minecraft:type_family": {
+        "family": [
+          "player"
+        ]
+      }
+    },
+    "component_groups": {
+      "minecraft:add_raid_omen": {
+        "minecraft:spell_effects": {
+          "add_effects": [
+            {
+              "display_on_screen_animation": true,
+              "duration": 30,
+              "effect": "raid_omen"
+            }
+          ],
+          "remove_effects": [
+            "bad_omen"
+          ]
+        },
+        "minecraft:timer": {
+          "looping": false,
+          "time": {
+            "min": 0.0,
+            "max": 0.0
+          },
+          "time_down_event": {
+            "event": "minecraft:clear_add_raid_omen",
+            "target": "self"
+          }
+        }
+      },
+      "minecraft:clear_raid_omen_spell_effect": {
+        "minecraft:spell_effects": {}
+      },
+      "minecraft:raid_trigger": {
+        "minecraft:raid_trigger": {
+          "triggered_event": {
+            "event": "minecraft:remove_raid_trigger",
+            "target": "self"
+          }
+        }
+      },
+      "scaleshift:size_0": {
+        "minecraft:scale": {
+          "value": 0.01
+        },
+        "minecraft:movement": {
+          "value": 0.003162
+        },
+        "minecraft:damage_sensor": {
+          "triggers": [
+            {
+              "cause": "suffocation",
+              "deals_damage": "no"
+            },
+            {
+              "cause": "fall",
+              "deals_damage": "no"
+            }
+          ]
+        }
+      },
+      "scaleshift:size_1": {
+        "minecraft:scale": {
+          "value": 0.015625
+        },
+        "minecraft:movement": {
+          "value": 0.004419
+        },
+        "minecraft:damage_sensor": {
+          "triggers": [
+            {
+              "cause": "suffocation",
+              "deals_damage": "no"
+            },
+            {
+              "cause": "fall",
+              "deals_damage": "no"
+            }
+          ]
+        }
+      },
+      "scaleshift:size_2": {
+        "minecraft:scale": {
+          "value": 0.03125
+        },
+        "minecraft:movement": {
+          "value": 0.007433
+        },
+        "minecraft:damage_sensor": {
+          "triggers": [
+            {
+              "cause": "suffocation",
+              "deals_damage": "no"
+            },
+            {
+              "cause": "fall",
+              "deals_damage": "no"
+            }
+          ]
+        }
+      },
+      "scaleshift:size_3": {
+        "minecraft:scale": {
+          "value": 0.0625
+        },
+        "minecraft:movement": {
+          "value": 0.0125
+        },
+        "minecraft:damage_sensor": {
+          "triggers": [
+            {
+              "cause": "suffocation",
+              "deals_damage": "no"
+            },
+            {
+              "cause": "fall",
+              "deals_damage": "no"
+            }
+          ]
+        }
+      },
+      "scaleshift:size_4": {
+        "minecraft:scale": {
+          "value": 0.125
+        },
+        "minecraft:movement": {
+          "value": 0.021022
+        },
+        "minecraft:damage_sensor": {
+          "triggers": [
+            {
+              "cause": "suffocation",
+              "deals_damage": "no"
+            },
+            {
+              "cause": "fall",
+              "deals_damage": "no"
+            }
+          ]
+        }
+      },
+      "scaleshift:size_5": {
+        "minecraft:scale": {
+          "value": 0.25
+        },
+        "minecraft:movement": {
+          "value": 0.035355
+        },
+        "minecraft:damage_sensor": {
+          "triggers": [
+            {
+              "cause": "suffocation",
+              "deals_damage": "no"
+            },
+            {
+              "cause": "fall",
+              "deals_damage": "no"
+            }
+          ]
+        }
+      },
+      "scaleshift:size_6": {
+        "minecraft:scale": {
+          "value": 0.5
+        },
+        "minecraft:movement": {
+          "value": 0.05946
+        },
+        "minecraft:damage_sensor": {
+          "triggers": [
+            {
+              "cause": "suffocation",
+              "deals_damage": "no"
+            },
+            {
+              "cause": "fall",
+              "deals_damage": "no"
+            }
+          ]
+        }
+      },
+      "scaleshift:size_7": {
+        "minecraft:scale": {
+          "value": 1
+        },
+        "minecraft:movement": {
+          "value": 0.1
+        }
+      },
+      "scaleshift:size_8": {
+        "minecraft:scale": {
+          "value": 2
+        },
+        "minecraft:movement": {
+          "value": 0.151572
+        },
+        "minecraft:damage_sensor": {
+          "triggers": [
+            {
+              "cause": "suffocation",
+              "deals_damage": "no"
+            }
+          ]
+        }
+      },
+      "scaleshift:size_9": {
+        "minecraft:scale": {
+          "value": 4
+        },
+        "minecraft:movement": {
+          "value": 0.22974
+        },
+        "minecraft:damage_sensor": {
+          "triggers": [
+            {
+              "cause": "suffocation",
+              "deals_damage": "no"
+            }
+          ]
+        }
+      },
+      "scaleshift:size_10": {
+        "minecraft:scale": {
+          "value": 8
+        },
+        "minecraft:movement": {
+          "value": 0.34822
+        },
+        "minecraft:damage_sensor": {
+          "triggers": [
+            {
+              "cause": "suffocation",
+              "deals_damage": "no"
+            }
+          ]
+        }
+      },
+      "scaleshift:size_11": {
+        "minecraft:scale": {
+          "value": 16
+        },
+        "minecraft:movement": {
+          "value": 0.527803
+        },
+        "minecraft:damage_sensor": {
+          "triggers": [
+            {
+              "cause": "suffocation",
+              "deals_damage": "no"
+            }
+          ]
+        }
+      }
+    },
+    "events": {
+      "minecraft:clear_add_raid_omen": {
+        "add": {
+          "component_groups": [
+            "minecraft:clear_raid_omen_spell_effect"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "minecraft:add_raid_omen"
+          ]
+        }
+      },
+      "minecraft:remove_raid_trigger": {
+        "remove": {
+          "component_groups": [
+            "minecraft:raid_trigger"
+          ]
+        }
+      },
+      "minecraft:gain_raid_omen": {
+        "add": {
+          "component_groups": [
+            "minecraft:add_raid_omen"
+          ]
+        }
+      },
+      "minecraft:trigger_raid": {
+        "add": {
+          "component_groups": [
+            "minecraft:raid_trigger"
+          ]
+        }
+      },
+      "scaleshift:size_0": {
+        "remove": {
+          "component_groups": [
+            "scaleshift:size_1",
+            "scaleshift:size_2",
+            "scaleshift:size_3",
+            "scaleshift:size_4",
+            "scaleshift:size_5",
+            "scaleshift:size_6",
+            "scaleshift:size_7",
+            "scaleshift:size_8",
+            "scaleshift:size_9",
+            "scaleshift:size_10",
+            "scaleshift:size_11"
+          ]
+        },
+        "add": {
+          "component_groups": [
+            "scaleshift:size_0"
+          ]
+        }
+      },
+      "scaleshift:size_1": {
+        "remove": {
+          "component_groups": [
+            "scaleshift:size_0",
+            "scaleshift:size_2",
+            "scaleshift:size_3",
+            "scaleshift:size_4",
+            "scaleshift:size_5",
+            "scaleshift:size_6",
+            "scaleshift:size_7",
+            "scaleshift:size_8",
+            "scaleshift:size_9",
+            "scaleshift:size_10",
+            "scaleshift:size_11"
+          ]
+        },
+        "add": {
+          "component_groups": [
+            "scaleshift:size_1"
+          ]
+        }
+      },
+      "scaleshift:size_2": {
+        "remove": {
+          "component_groups": [
+            "scaleshift:size_0",
+            "scaleshift:size_1",
+            "scaleshift:size_3",
+            "scaleshift:size_4",
+            "scaleshift:size_5",
+            "scaleshift:size_6",
+            "scaleshift:size_7",
+            "scaleshift:size_8",
+            "scaleshift:size_9",
+            "scaleshift:size_10",
+            "scaleshift:size_11"
+          ]
+        },
+        "add": {
+          "component_groups": [
+            "scaleshift:size_2"
+          ]
+        }
+      },
+      "scaleshift:size_3": {
+        "remove": {
+          "component_groups": [
+            "scaleshift:size_0",
+            "scaleshift:size_1",
+            "scaleshift:size_2",
+            "scaleshift:size_4",
+            "scaleshift:size_5",
+            "scaleshift:size_6",
+            "scaleshift:size_7",
+            "scaleshift:size_8",
+            "scaleshift:size_9",
+            "scaleshift:size_10",
+            "scaleshift:size_11"
+          ]
+        },
+        "add": {
+          "component_groups": [
+            "scaleshift:size_3"
+          ]
+        }
+      },
+      "scaleshift:size_4": {
+        "remove": {
+          "component_groups": [
+            "scaleshift:size_0",
+            "scaleshift:size_1",
+            "scaleshift:size_2",
+            "scaleshift:size_3",
+            "scaleshift:size_5",
+            "scaleshift:size_6",
+            "scaleshift:size_7",
+            "scaleshift:size_8",
+            "scaleshift:size_9",
+            "scaleshift:size_10",
+            "scaleshift:size_11"
+          ]
+        },
+        "add": {
+          "component_groups": [
+            "scaleshift:size_4"
+          ]
+        }
+      },
+      "scaleshift:size_5": {
+        "remove": {
+          "component_groups": [
+            "scaleshift:size_0",
+            "scaleshift:size_1",
+            "scaleshift:size_2",
+            "scaleshift:size_3",
+            "scaleshift:size_4",
+            "scaleshift:size_6",
+            "scaleshift:size_7",
+            "scaleshift:size_8",
+            "scaleshift:size_9",
+            "scaleshift:size_10",
+            "scaleshift:size_11"
+          ]
+        },
+        "add": {
+          "component_groups": [
+            "scaleshift:size_5"
+          ]
+        }
+      },
+      "scaleshift:size_6": {
+        "remove": {
+          "component_groups": [
+            "scaleshift:size_0",
+            "scaleshift:size_1",
+            "scaleshift:size_2",
+            "scaleshift:size_3",
+            "scaleshift:size_4",
+            "scaleshift:size_5",
+            "scaleshift:size_7",
+            "scaleshift:size_8",
+            "scaleshift:size_9",
+            "scaleshift:size_10",
+            "scaleshift:size_11"
+          ]
+        },
+        "add": {
+          "component_groups": [
+            "scaleshift:size_6"
+          ]
+        }
+      },
+      "scaleshift:size_7": {
+        "remove": {
+          "component_groups": [
+            "scaleshift:size_0",
+            "scaleshift:size_1",
+            "scaleshift:size_2",
+            "scaleshift:size_3",
+            "scaleshift:size_4",
+            "scaleshift:size_5",
+            "scaleshift:size_6",
+            "scaleshift:size_8",
+            "scaleshift:size_9",
+            "scaleshift:size_10",
+            "scaleshift:size_11"
+          ]
+        },
+        "add": {
+          "component_groups": [
+            "scaleshift:size_7"
+          ]
+        }
+      },
+      "scaleshift:size_8": {
+        "remove": {
+          "component_groups": [
+            "scaleshift:size_0",
+            "scaleshift:size_1",
+            "scaleshift:size_2",
+            "scaleshift:size_3",
+            "scaleshift:size_4",
+            "scaleshift:size_5",
+            "scaleshift:size_6",
+            "scaleshift:size_7",
+            "scaleshift:size_9",
+            "scaleshift:size_10",
+            "scaleshift:size_11"
+          ]
+        },
+        "add": {
+          "component_groups": [
+            "scaleshift:size_8"
+          ]
+        }
+      },
+      "scaleshift:size_9": {
+        "remove": {
+          "component_groups": [
+            "scaleshift:size_0",
+            "scaleshift:size_1",
+            "scaleshift:size_2",
+            "scaleshift:size_3",
+            "scaleshift:size_4",
+            "scaleshift:size_5",
+            "scaleshift:size_6",
+            "scaleshift:size_7",
+            "scaleshift:size_8",
+            "scaleshift:size_10",
+            "scaleshift:size_11"
+          ]
+        },
+        "add": {
+          "component_groups": [
+            "scaleshift:size_9"
+          ]
+        }
+      },
+      "scaleshift:size_10": {
+        "remove": {
+          "component_groups": [
+            "scaleshift:size_0",
+            "scaleshift:size_1",
+            "scaleshift:size_2",
+            "scaleshift:size_3",
+            "scaleshift:size_4",
+            "scaleshift:size_5",
+            "scaleshift:size_6",
+            "scaleshift:size_7",
+            "scaleshift:size_8",
+            "scaleshift:size_9",
+            "scaleshift:size_11"
+          ]
+        },
+        "add": {
+          "component_groups": [
+            "scaleshift:size_10"
+          ]
+        }
+      },
+      "scaleshift:size_11": {
+        "remove": {
+          "component_groups": [
+            "scaleshift:size_0",
+            "scaleshift:size_1",
+            "scaleshift:size_2",
+            "scaleshift:size_3",
+            "scaleshift:size_4",
+            "scaleshift:size_5",
+            "scaleshift:size_6",
+            "scaleshift:size_7",
+            "scaleshift:size_8",
+            "scaleshift:size_9",
+            "scaleshift:size_10"
+          ]
+        },
+        "add": {
+          "component_groups": [
+            "scaleshift:size_11"
+          ]
+        }
+      },
+      "scaleshift:size_reset": {
+        "remove": {
+          "component_groups": [
+            "scaleshift:size_0",
+            "scaleshift:size_1",
+            "scaleshift:size_2",
+            "scaleshift:size_3",
+            "scaleshift:size_4",
+            "scaleshift:size_5",
+            "scaleshift:size_6",
+            "scaleshift:size_7",
+            "scaleshift:size_8",
+            "scaleshift:size_9",
+            "scaleshift:size_10",
+            "scaleshift:size_11"
+          ]
+        }
+      }
+    }
+  }
+}

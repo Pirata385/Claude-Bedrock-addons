@@ -1,0 +1,29 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "scaleshift:mini_player",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/steve"
+      },
+      "geometry": {
+        "default": "geometry.humanoid.custom"
+      },
+      "animations": {
+        "move": "animation.scaleshift.mini_player.move"
+      },
+      "scripts": {
+        "scale": "0.9375 * q.property('scaleshift:size')",
+        "animate": [
+          "move"
+        ]
+      },
+      "render_controllers": [
+        "controller.render.scaleshift_plain"
+      ]
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "resource_pack_name": "scaleshift",
+  "texture_name": "atlas.items",
+  "texture_data": {
+    "scaleshift_enlarging_lens": {
+      "textures": "textures/scaleshift/items/enlarging_lens"
+    },
+    "scaleshift_reducing_lens": {
+      "textures": "textures/scaleshift/items/reducing_lens"
+    },
+    "scaleshift_black_hole_cannon": {
+      "textures": "textures/scaleshift/items/black_hole_cannon"
+    },
+    "scaleshift_packed_dome": {
+      "textures": "textures/scaleshift/items/packed_dome"
+    }
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "format_version": "1.26.70",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "scaleshift:voxels",
+      "is_summonable": true,
+      "is_spawnable": false,
+      "properties": {
+        "scaleshift:m0": {
+          "type": "int",
+          "range": [
+            0,
+            65535
+          ],
+          "default": 0,
+          "client_sync": true
+        },
+        "scaleshift:m1": {
+          "type": "int",
+          "range": [
+            0,
+            65535
+          ],
+          "default": 0,
+          "client_sync": true
+        },
+        "scaleshift:m2": {
+          "type": "int",
+          "range": [
+            0,
+            65535
+          ],
+          "default": 0,
+          "client_sync": true
+        },
+        "scaleshift:m3": {
+          "type": "int",
+          "range": [
+            0,
+            65535
+          ],
+          "default": 0,
+          "client_sync": true
+        },
+        "scaleshift:tex": {
+          "type": "int",
+          "range": [
+            0,
+            373
+          ],
+          "default": 0,
+          "client_sync": true
+        },
+        "scaleshift:level": {
+          "type": "int",
+          "range": [
+            0,
+            2
+          ],
+          "default": 0,
+          "client_sync": true
+        }
+      }
+    },
+    "components": {
+      "minecraft:type_family": {
+        "family": [
+          "scaleshift_display",
+          "inanimate"
+        ]
+      },
+      "minecraft:collision_box": {
+        "width": 0.01,
+        "height": 0.01
+      },
+      "minecraft:physics": {
+        "has_gravity": false,
+        "has_collision": false
+      },
+      "minecraft:health": {
+        "value": 1,
+        "max": 1
+      },
+      "minecraft:damage_sensor": {
+        "triggers": [
+          {
+            "cause": "all",
+            "deals_damage": "no"
+          }
+        ]
+      },
+      "minecraft:body_rotation_blocked": {},
+      "minecraft:fire_immune": {},
+      "minecraft:persistent": {},
+      "minecraft:knockback_resistance": {
+        "value": 1
+      },
+      "minecraft:breathable": {
+        "breathes_water": true,
+        "breathes_air": true,
+        "breathes_lava": true,
+        "breathes_solids": true
+      }
+    }
+  }
+}
