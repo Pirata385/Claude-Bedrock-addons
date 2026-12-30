@@ -7,7 +7,7 @@ Este repositório serve para **criar, atualizar e armazenar addons para Minecraf
 - Trabalhe **somente** na pasta que o usuário pedir, ou na que está sendo editada na sessão atual.
 - **Ignore as outras pastas de addons**: não leia, não altere, não reformate, não mova, não apague e não reempacote nada nelas, mesmo que veja um problema.
 - Se não estiver claro qual é a pasta da tarefa, pergunte antes de mexer.
-- Única exceção: o `README.md` da raiz, onde você adiciona ou atualiza **apenas a linha do addon em que está trabalhando**.
+- Única exceção: o `README.md` da raiz, onde você adiciona, atualiza ou remove **apenas a linha do addon em que está trabalhando**.
 
 ## Idioma
 
@@ -15,7 +15,7 @@ Os addons são **em inglês**: nomes, descrições, textos do jogo, arquivos `.l
 
 ## Estrutura
 
-Cada addon fica em sua própria pasta na raiz:
+Cada addon ativo fica em sua própria pasta na raiz (os arquivados ficam em `archived/`, veja [Addons arquivados](#addons-arquivados)):
 
 ```
 <addon-name>/
@@ -49,12 +49,12 @@ Toda criação ou atualização termina com o addon empacotado e o link publicad
    zip -r dist/<addon-name>.mcaddon BP RP
    ```
 
-4. **Atualizar o link** no `README.md` da raiz (a página principal do repositório).
+4. **Atualizar o link** no `README.md` da raiz (a página principal do repositório). Addons arquivados não têm link.
 5. **Commitar o pacote** junto com o código-fonte: o link só funciona se o `.mcaddon` estiver no repositório.
 
 ## Links de download na página principal
 
-O `README.md` da raiz mantém uma seção `## Downloads` com um link para cada addon:
+O `README.md` da raiz mantém uma seção `## Downloads` com um link para cada addon ativo:
 
 ```markdown
 ## Downloads
@@ -65,3 +65,10 @@ O `README.md` da raiz mantém uma seção `## Downloads` com um link para cada a
 ```
 
 Os links apontam para a branch `main`. Se o trabalho estiver em outra branch, avise o usuário que o link só passa a funcionar depois do merge.
+
+## Addons arquivados
+
+Addons arquivados ficam em `archived/<addon-name>/`, com a mesma estrutura interna. Para arquivar um addon:
+
+1. **Mover** a pasta inteira com `git mv <addon-name> archived/<addon-name>`, sem alterar o conteúdo.
+2. **Remover o download** do `README.md` da raiz: apague a linha do addon na tabela de `## Downloads`. Addons arquivados não aparecem nessa tabela.
